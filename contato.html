@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <title> JOIAS </title>
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="topo">
+            <p class="textoMenu">
+                Frete grátis durante toda black friday.
+            </p>    
+        </div>
+
+        <div class="menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <p class="textoLogo"> MIYU </p>
+                <li><a href="carrinho.html"><img src="assets/carrinho.png" alt="Carrinho"></a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="banner">
+        <img src="assets/bannerPort.png" alt="">
+        
+
+    </section>
+
+    <section id="nicoli">
+        <img src="assets/midiaNicoli.jpeg" alt="banner Nicoli">
+        <div class="divPorti">
+            <p class="textoPrincipal">
+                Nicoli, 19 anos, tenho diploma em técnico em informática pelo Senac 
+                e atualmente curso ADS (análise e desenvolvimento de sistemas) na 
+                Universidade de Mogi das Cruzes. Tenho interesse em desenvolvimento web 
+                e em passatempos como cozinhar, ler e aprender a tocar violão/guitarra.
+            </p>
+        </div>
+    </section>
+
+    <section id="lucas">
+        <img src="assets/midiaLucas.jpeg" alt="banner lucas">
+        <div class="divPorti">
+            <p class="textoPrincipal">
+                Lucas, 19 anos, tenho diploma de administração (ensino médio técnico) 
+                e atualmente estudo ADS (análise e desenvolvimento de sistemas) na 
+                Universidade de Mogi Das Cruzes. Tenho interesse em ciências da biologia
+                e cyber segurança, gosto de ler livros com temas de ficção, ficção científica
+                e fantasia.
+            </p>
+        </div>
+    </section>
+
+    <section id="marcelo">
+        <img src="assets/MidiaMarcelo.jpeg" alt="banner marcelo">
+        <div class="divPorti">
+            <p class="textoPrincipal">
+                Marcelo, 18 anos, atualmente estudando ADS (análise e desenvolvimento de sistemas)
+                na Universidade de Mogi Das Cruzes. Tenho interesse em criação de conteúdo, edição
+                de vídeo e helpdesk, gosto de gravar e editar videos pra postar na internet.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+         <h2 class="textoLogo">
+               MIYU
+        </h2>
+
+        <div class="rodape">
+
+
+            <div class="rodape1">
+                <b>
+                    Formas de pagamento
+                </b>
+                <div class="formasPag">
+                    <img src="assets/visa.png" alt="Cartão Visa">
+                    <img src="assets/icon_master.png" alt="Cartão Mastercard">
+                    <img src="assets/pix.png" alt="Pix">
+                </div>
+
+            </div>
+
+            <div class="rodape2">
+                <div class="links">
+                    <b> Links </b>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                </ul>
+                </div>
+
+            </div>
+            
+        </div> <!-- fim da div rodapé -->
+    
+    <div class="direitos">
+        <hr class="hrDireitos">
+        <hr class="hrDireitos">
+        <p> &copy;2026. Direitos reservados a Miyu. </p>
+        <p> Desenvolvido por Nic0libatista. </p>
+        
+    </div>
+    </footer>
+
+    <script>
+        
+        const cabecalho = document.getElementById('cabecalho');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 32) {
+                cabecalho.classList.add('rolando');
+            } else {
+                cabecalho.classList.remove('rolando');
+            }
+        });
+
+    </script>
+
+</body>
+</html>

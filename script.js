@@ -19,7 +19,7 @@ const produtos = [
     {
         id: 3,
         categoria: "colar",
-        nome: "Colar Choker Elos Dourados",
+        nome: "Colar Choker Elos",
         descricao: "Choker moderna banhada a ouro 18k com elos achatados e fecho extensor.",
         preco: 189.90,
         imagem: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80"
@@ -27,7 +27,7 @@ const produtos = [
     {
         id: 4,
         categoria: "colar",
-        nome: "Colar Pingente Coração",
+        nome: "Colar Pingente",
         descricao: "Colar delicado com pingente minimalista em ouro rosé 18k.",
         preco: 220.00,
         imagem: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80"
@@ -37,7 +37,7 @@ const produtos = [
     {
         id: 5,
         categoria: "anel",
-        nome: "Anel Solitário Ouro 18k",
+        nome: "Anel Solitário Ouro",
         descricao: "Anel clássico em ouro 18k com acabamento polido e design minimalista.",
         preco: 480.00,
         imagem: "https://cdn.awsli.com.br/2500x2500/2452/2452519/produto/166991521/whatsapp-image-2025-11-07-at-15-19-18-s890r5x23a.jpeg"
@@ -45,7 +45,7 @@ const produtos = [
     {
         id: 6,
         categoria: "anel",
-        nome: "Anel Aparador Cravejado",
+        nome: "Anel Aparador",
         descricao: "Meia aliança cravejada com microzircônias para compor com outros anéis.",
         preco: 175.00,
         imagem: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80"
@@ -53,7 +53,7 @@ const produtos = [
     {
         id: 7,
         categoria: "anel",
-        nome: "Anel Orgânico Dourado",
+        nome: "Anel Orgânico",
         descricao: "Design contemporâneo com curvas fluidas e banho em ouro 18k.",
         preco: 145.00,
         imagem: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=800&q=80"
@@ -77,7 +77,7 @@ const produtos = [
     {
         id: 16,
         categoria: "anel",
-        nome: "Aliança Lisa Clássica",
+        nome: "Aliança Lisa",
         descricao: "Aliança anatômica em ouro amarelo 18k com polimento espelhado.",
         preco: 390.00,
         imagem: "https://images.unsplash.com/photo-1543294001-f7cd5d7fb516?auto=format&fit=crop&w=800&q=80"
@@ -95,7 +95,7 @@ const produtos = [
     {
         id: 10,
         categoria: "pulseira",
-        nome: "Bracelete Liso Ouro 18k",
+        nome: "Bracelete Liso Ouro",
         descricao: "Bracelete rígido minimalista com trava oculta e brilho espelhado.",
         preco: 240.00,
         imagem: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=80"
@@ -111,7 +111,7 @@ const produtos = [
     {
         id: 12,
         categoria: "pulseira",
-        nome: "Pulseira Elo Português",
+        nome: "Pulseira Elo",
         descricao: "Pulseira tradicional em prata 925 ideal para adicionar berloques.",
         preco: 165.00,
         imagem: "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=800&q=80"
