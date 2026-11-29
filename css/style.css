@@ -673,6 +673,20 @@ footer{
 
 @media (max-width:600px) {
 
+    .textoLogo {
+        font-size: 22px;
+        letter-spacing: 0.08em;
+    }
+
+    .menu ul li a {
+        font-size: 14px;
+        letter-spacing: 0.04em;
+    }
+
+    .menu img {
+        width: 18px;
+    }
+
     .infos{
         display: block;
     }
