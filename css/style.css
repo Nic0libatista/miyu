@@ -865,10 +865,15 @@ footer{
 
     .produto {
         max-height: none;
+        font-size: 1rem;
     }
 
     .descricaoProd{
         max-width: none;
+    }
+
+    .descricaoProd p {
+        font-size: 1.2rem;
     }
 
     .especiaisImg img{
