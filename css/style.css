@@ -151,11 +151,13 @@ header.rolando .menu ul li a, header.rolando .menu .textoLogo{
 }
 
 .conjimagens{
-    margin: 30px auto;
-    display: flex;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     flex: 1;
     gap: 30px;
 }
+
 
 .imagemEspecialidade{
     position: relative;
@@ -357,7 +359,35 @@ footer{
     background-color: rgba(177, 159, 135, 0.705);
 }
 
+.menu{
+    height: 50px;
+}
 
+.menuProdutos{
+    opacity: 0;
+    visibility: hidden;
+    background-color: var(--preto);
+    transition-delay: 0.35s;
+}
+
+
+.menu:has(#linkProdutos:hover) .menuProdutos, .menuProdutos:hover {
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0s;
+}
+
+.menu:has(#linkProdutos:hover) .menuProdutos, .menuProdutos:hover ul li a:hover{
+    color: var(--branco) !important;
+}
+
+.menuProdutos ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    padding: 5px 0;
+}
 
 .bannerProd{
     background-color: var(--dourado);
@@ -373,7 +403,7 @@ footer{
     top: 130px;
 }
 
-#colares, #pulseiras, #aneis{
+#colares, #pulseiras, #aneis, #personalizados, #brincos{
     display: flex;
     max-width: 1200px;
     margin: 30px auto;
@@ -394,6 +424,43 @@ footer{
     flex-direction: column;
     flex: 1; 
     font-size: 13px;
+}
+
+.areaTamanhos {
+    margin: 10px 0;
+    text-align: left;
+}
+
+.areaTamanhos p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.opcoesTamanho {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.btnTamanho {
+    width: 22px;
+    height: 20px;
+    border: 1px solid var(--dourado);
+    background-color: var(--branco);
+    color: var(--preto);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btnTamanho:hover {
+    border: 2px solid var(--ouro);
+}
+
+
+.btnTamanho.selecionado {
+    background-color: var(--rosaSuave);
+    color: var(--branco);
+    border: 2px solid var(--dourado);
 }
 
 .produto{
@@ -665,7 +732,7 @@ footer{
     }
 
     .textoDescricao{
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
 
     .textoPreco{
@@ -694,12 +761,55 @@ footer{
         border-radius: 15px 25px;
     }
 
+    .conjimagens{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .contatoImg{
         display: none;
     }
 
+    .menuProdutos{
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .menuProdutos ul li a{
+        color: var(--branco) !important;
+    }
+
+    .produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 90%;
+        gap: 50px;
+    }
+
+
+    .produto {
+        min-height: 390px !important;
+    }
+
+    .descricaoProd{
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .imagemProd img {
+        height: 170px;
+    }
+
+    .descricaoProd h2{
+        font-weight: 800;
+    }
+
+    .descricaoProd p{
+        font-size: 1.5rem;
+    }
+
     .botaoComprar{
         display: block;
+        margin-top: auto;
+        margin-bottom: 10px;
     }
 
 }
@@ -727,7 +837,6 @@ footer{
     .conjimagens{
         display: block;
         margin-top: 30px;
-        
     }
 
     .imagemEspecialidade{
@@ -741,6 +850,10 @@ footer{
     .diferenciais p {
     margin: 18px auto;
     max-width: 90%;
+    }
+
+    .menuProdutos ul{
+        gap: 0;
     }
 
     .produtos{
@@ -807,4 +920,15 @@ footer{
         box-shadow: 8px 8px 0px var(--dourado);
     }
     
+}
+
+@media (max-width: 380px) {
+    .menuProdutos ul {
+        gap: 0; 
+    }
+
+    .menuProdutos ul li a {
+        font-size: 10px;
+        letter-spacing: 0.03em;
+    }
 }

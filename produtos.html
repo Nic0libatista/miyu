@@ -22,11 +22,20 @@
         <div class="menu">
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="produtos.html" id="linkProdutos">Produtos</a></li>
                 <p class="textoLogo"> MIYU </p>
-                <li><a href="carrinho.html"><img src="assets/carrinho.png" alt="Carrinho"></a></li>
                 <li><a href="contato.html">Contato</a></li>
+                <li><a href="carrinho.html"><img src="assets/carrinho.png" alt="Carrinho"></a></li>
             </ul>
+            <div class="menuProdutos">
+                <ul>
+                    <li><a href="#bannerColares">Colares</a></li>
+                    <li><a href="#bannerAneis">Aneis</a></li>
+                    <li><a href="#bannerPersonalizados"> Personalizados </a></li>
+                    <li><a href="#bannerPulseira">Pulseiras</a></li>
+                    <li><a href="#bannerBrincos">Brincos</a></li>
+                </ul>
+            </div>
         </div>
     </header>
 
@@ -55,7 +64,19 @@
 
    </section>
 
-     <section class="bannerProd bannerProdMargin" id="bannerPulseira">
+   <section class="bannerProd bannerProdMargin" id="bannerPersonalizados">
+        <h2 class="textoPrincipal"> ANEIS PERSONALIZADOS </h2>
+   </section>
+
+    <section class="personalizados" id="personalizados">
+
+   <div class="produtos" id="produtos-personalizado">
+
+   </div>
+
+   </section>
+
+    <section class="bannerProd bannerProdMargin" id="bannerPulseira">
         <h2 class="textoPrincipal"> PULSEIRAS </h2>
     </section>
 
@@ -66,6 +87,19 @@
    </div>
 
    </section>
+
+   <section class="bannerProd bannerProdMargin" id="bannerBrincos">
+        <h2 class="textoPrincipal"> BRINCOS </h2>
+    </section>
+
+    <section class="brincos" id="brincos">
+
+   <div class="produtos" id="produtos-brinco">
+
+   </div>
+
+   </section>
+
 <hr>
    <footer>
          <h2 class="textoLogo">
@@ -120,6 +154,21 @@
             cabecalho.classList.remove('rolando');
         }
     });
+
+    function selecionarTamanho(id, tamanho, botao) {
+
+    let area = botao.parentElement;
+
+    let botoes = area.querySelectorAll(".btnTamanho");
+
+    botoes.forEach(function(btn) {
+        btn.classList.remove("selecionado");
+    });
+
+    botao.classList.add("selecionado");
+}
+
+
 </script>
 <script src="script.js"></script>
 </body>
