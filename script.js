@@ -470,7 +470,6 @@ function calcularCep() {
 
     freteAtivo = true;
 
-    // Cria a div logo após o input #cep
     campoCep.insertAdjacentHTML("beforebegin", `
         <div id="infoCep" class="avisoCep">
             <p> Você ganhou <b> frete gratis </b>! </p>
