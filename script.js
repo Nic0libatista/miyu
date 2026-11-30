@@ -320,7 +320,8 @@ function adicionar(id) {
         : "Único";
 
     let item = carrinho.find(function(p) {
-        return p.id === id;
+        return p.id === id &&
+        p.tamanho === tamanho;;
     });
 
     if (item) {
