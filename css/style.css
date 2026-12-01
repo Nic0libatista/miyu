@@ -18,6 +18,10 @@
     box-sizing: border-box;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 
 /* Estilo do Logo  */
 .textoLogo {
@@ -242,9 +246,12 @@ h2 a:hover {
 .contato{
     display: flex;
     background-color: #5487a4;
+    height: 600px;
 }
+
 .contatoImg{
     width: 60%;
+    height: 100%;
 }
 
 .contatoImg img{
@@ -359,8 +366,8 @@ footer{
     background-color: rgba(177, 159, 135, 0.705);
 }
 
-.menu{
-    height: 50px;
+#menuProdd{
+    height: 60px;
 }
 
 .menuProdutos{
@@ -739,9 +746,6 @@ footer{
         font-size: 1.3rem;
     }
 
-    .contatoImg img{
-        height: 520px;
-    }
 
     #nicoli, #lucas, #marcelo{
         max-width: 1300px;

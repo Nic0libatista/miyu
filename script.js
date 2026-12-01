@@ -422,7 +422,7 @@ function mostrarCarrinho() {
 
     // VERIFICA SE O CEP TEM 8 DÍGITOS ANTES DE MOSTRAR O FRETE
     let campoCep = document.getElementById("cep");
-    let cep = campoCep ? campoCep.value : "";
+    let cep = campoCep ? campoCep.value.replace(/\D/g, "") : "";
 
     let valorFrete = 0;
     let valorDesconto = 0;
@@ -526,7 +526,9 @@ function finalizarCompra() {
         return;
     }
 
-    let cep = document.getElementById("cep").value;
+    let campoCep = document.getElementById("cep");
+
+    let cep = campoCep.value.replace(/\D/g, "");
 
     if (cep.length !== 8) {
         alert("Confira seu cep antes de finalizar a compra!");
